@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "first_name": "Sai",
+    "last_name": "Ganesh",
+    "email": "sai@example.com",
+    "gender": "Male",
+    "job_title": "Software Engineer"
+  },
+  {
+    "id": 2,
+    "first_name": "Rahul",
+    "last_name": "Kumar",
+    "email": "rahul@example.com",
+    "gender": "Male",
+    "job_title": "Backend Developer"
+  }
+]
